@@ -1,0 +1,10 @@
+﻿# Bo qua cac thu muc backup va preview cua Altium
+History/
+__Previews/
+Project Logs*/
+
+# Bo qua cac file he thong va cache khong can thiet
+*.dat
+*.PrjPcbStructure
+*.~*
+*.LOG
